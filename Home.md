@@ -1,2 +1,1 @@
-```css
-verde```
+```css verde```
