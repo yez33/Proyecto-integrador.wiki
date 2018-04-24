@@ -1,0 +1,1 @@
+![](http://www.relativelyinteresting.com/wp-content/uploads/2011/03/windows-vs-mac-vs-linux.jpg)
